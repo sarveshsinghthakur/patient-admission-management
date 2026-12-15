@@ -115,7 +115,7 @@
   pointer-events: none;
   z-index: 1;
 }
-.toolbar__search input {
+.toolbar .toolbar__search input {
   padding-left: 36px;
 }
 .toolbar__filters {
