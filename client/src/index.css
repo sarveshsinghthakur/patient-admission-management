@@ -425,12 +425,13 @@
   }
   .register__table td {
     display: grid;
-    grid-template-columns: 6.5em minmax(0, 1fr);
+    grid-template-columns: 7.5em minmax(0, 1fr);
     gap: var(--space-sm);
     width: 50%;
     padding: var(--space-3xs) 0;
     border: 0;
     align-items: baseline;
+    order: 3;
   }
   .register__table td::before {
     content: attr(data-label);
