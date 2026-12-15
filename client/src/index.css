@@ -113,6 +113,10 @@
   transform: translateY(-50%);
   color: var(--color-muted);
   pointer-events: none;
+  z-index: 1;
+}
+.toolbar__search input {
+  padding-left: 36px;
 }
 .toolbar__filters {
   display: flex;
