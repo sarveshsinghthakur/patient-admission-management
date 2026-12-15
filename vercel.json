@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "cd client && npm install && npm run build",
+  "functions": {
+    "app.py": {
+      "excludeFiles": "{.venv/**,client/node_modules/**,client/src/**,client/public/**,tests/**,screenshots/**,.hallmark/**,**/__pycache__/**,*.db}"
+    }
+  }
+}
