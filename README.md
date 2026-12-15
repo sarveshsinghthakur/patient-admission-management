@@ -2,7 +2,9 @@
 
 A full-stack patient admission management app for hospital staff: add patients, view the register, filter by ward / department / doctor, search by name, edit records, mark patients as discharged, and delete with confirmation — on a clean, responsive interface that works on mobile, tablet and desktop.
 
-**Live link:** _deployment in progress — see below_
+**Live link:** https://patient-admission-management-fawn.vercel.app
+
+**Repository:** https://github.com/sarveshsinghthakur/patient-admission-management
 
 ## Tech stack
 
@@ -97,4 +99,18 @@ python -m pytest
 
 ## Screenshots
 
-_Coming with the final submission build._
+### Desktop — register with live stats and filters
+
+![Desktop register view](screenshots/desktop-register.png)
+
+### Add patient — frontend validation catches bad input before the server does
+
+![Add patient form with validation errors](screenshots/desktop-add-form.png)
+
+### Mobile — cards layout below 80rem, every row restates its labels
+
+![Mobile card layout](screenshots/mobile-register.png)
+
+### Tablet — delete confirmation dialog
+
+![Delete confirmation dialog on tablet](screenshots/tablet-delete-confirm.png)
